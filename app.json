@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "Es Tu Tanda",
+    "slug": "es-tu-tanda",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,10 +13,10 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.tandaconfiable.mobile"
+      "bundleIdentifier": "com.estutanda.mobile"
     },
     "android": {
-      "package": "com.tandaconfiable.mobile",
+      "package": "com.estutanda.mobile",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -31,7 +31,7 @@
       [
         "@stripe/stripe-react-native",
         {
-          "merchantIdentifier": "merchant.com.tandaconfiable",
+          "merchantIdentifier": "merchant.com.estutanda",
           "enableGooglePay": false
         }
       ]

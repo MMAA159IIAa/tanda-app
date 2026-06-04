@@ -13,7 +13,7 @@ import * as Linking from 'expo-linking';
 
 const prefix = Linking.createURL('/');
 const linking = {
-  prefixes: [prefix, 'tandaconfiable://', 'https://tandaconfiable.com'],
+  prefixes: [prefix, 'estutanda://', 'https://estutanda.com'],
   config: {
     screens: {
       JoinTanda: 'join/:code', 

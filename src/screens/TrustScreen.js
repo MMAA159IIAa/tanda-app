@@ -9,7 +9,7 @@ export default function TrustScreen({ onContinue }) {
       <ScrollView contentContainerStyle={styles.container}>
         <View style={styles.header}>
           <Text style={styles.emoji}>🛡️</Text>
-          <Text style={styles.title}>¿Por qué confiar en Tanda Confiable?</Text>
+          <Text style={styles.title}>¿Por qué confiar en EsTuTanda?</Text>
           <Text style={styles.subtitle}>Tu ahorro es sagrado, y nosotros lo protegemos con tecnología de punta.</Text>
         </View>
 
@@ -18,7 +18,7 @@ export default function TrustScreen({ onContinue }) {
             <Text style={styles.icon}>✅</Text>
             <View style={styles.textBlock}>
               <Text style={styles.itemTitle}>Fondo de Protección</Text>
-              <Text style={styles.itemDesc}>Cada tanda tiene un fondo de seguridad. Si alguien falla, el sistema cubre el pago automáticamente.</Text>
+              <Text style={styles.itemDesc}>Cada estutanda tiene un fondo de seguridad. Si alguien falla, el sistema cubre el pago automáticamente.</Text>
             </View>
           </View>
 

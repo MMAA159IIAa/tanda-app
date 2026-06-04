@@ -108,7 +108,7 @@ export default function TandaDetailsScreen({ user, tandaId, navigate }) {
             
             // 2. Initialize Payment Sheet
             const { error: initError } = await initPaymentSheet({
-              merchantDisplayName: 'Tanda Confiable',
+              merchantDisplayName: 'EsTuTanda',
               paymentIntentClientSecret: clientSecret,
             });
             if (initError) throw new Error(initError.message);
@@ -179,7 +179,7 @@ export default function TandaDetailsScreen({ user, tandaId, navigate }) {
           <TouchableOpacity
             style={styles.shareIconBtn}
             onPress={() => {
-              const text = `¡Únete a mi Tanda "${tanda.nombre}" en Tanda Confiable! Código: ${tanda.codigo_invitacion}`;
+              const text = `¡Únete a mi Tanda "${tanda.nombre}" en EsTuTanda! Código: ${tanda.codigo_invitacion}`;
               const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
               if (Platform.OS === 'web') window.open(url, '_blank');
               else Share.share({ message: text });

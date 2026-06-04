@@ -14,18 +14,18 @@ export default function LandingScreen({ onStart }) {
           <View style={styles.badgeContainer}>
              <Text style={styles.badgeText}>⭐ NUEVA ERA DEL AHORRO</Text>
           </View>
-          <Text style={styles.heroTitle}>La primera app donde tu tanda nunca se detiene</Text>
+          <Text style={styles.heroTitle}>La primera app donde tu estutanda nunca se detiene</Text>
           <Text style={styles.heroSubtitle}>Ahorra desde $200 por semana y recibe hasta $10,000 sin el riesgo de que alguien falle.</Text>
           
           <View style={styles.mainFeature}>
             <Text style={styles.fireIcon}>🔥</Text>
-            <Text style={styles.mainFeatureText}>“Aquí no solo ahorras… aquí tu tanda está protegida y puedes ganar más si cumples”</Text>
+            <Text style={styles.mainFeatureText}>“Aquí no solo ahorras… aquí tu estutanda está protegida y puedes ganar más si cumples”</Text>
           </View>
         </View>
 
         {/* VALOR - TIPOS DE TANDA */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Elige tu Tanda Ideal</Text>
+          <Text style={styles.sectionTitle}>Elige tu EstuTanda Ideal</Text>
           <Text style={styles.sectionDesc}>Comienza según tu meta financiera de 10 semanas.</Text>
           
           <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.cardsScroll} snapToInterval={width * 0.75 + 16} decelerationRate="fast">
@@ -80,10 +80,10 @@ export default function LandingScreen({ onStart }) {
             <Text style={styles.securityEmoji}>🛡️</Text>
             <Text style={styles.securityTitle}>“Aunque alguien falle, tu tanda sigue. Está protegida.”</Text>
           </View>
-          <Text style={styles.securitySubtext}>Cada tanda cuenta con un fondo de protección que cubre incumplimientos.</Text>
+          <Text style={styles.securitySubtext}>Cada estutanda cuenta con un fondo de protección que cubre incumplimientos.</Text>
           <View style={styles.securityBulletList}>
             <View style={styles.bulletItem}><Text style={styles.bulletCheck}>✓</Text><Text style={styles.securityBullet}>Sistema de protección activo</Text></View>
-            <View style={styles.bulletItem}><Text style={styles.bulletCheck}>✓</Text><Text style={styles.securityBullet}>Fondo de respaldo en cada tanda</Text></View>
+            <View style={styles.bulletItem}><Text style={styles.bulletCheck}>✓</Text><Text style={styles.securityBullet}>Fondo de respaldo en cada estutanda</Text></View>
             <View style={styles.bulletItem}><Text style={styles.bulletCheck}>✓</Text><Text style={styles.securityBullet}>Monitoreo en tiempo real</Text></View>
           </View>
         </View>

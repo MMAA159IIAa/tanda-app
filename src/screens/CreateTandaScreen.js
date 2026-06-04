@@ -58,7 +58,7 @@ export default function CreateTandaScreen({ user, navigate }) {
   };
 
   const handleShare = async () => {
-    const text = `¡Únete a mi Tanda Privada "${nombre}" en Tanda Confiable! Ahorramos $${currentTipo.monto} a la semana de forma segura. Usa mi código: ${generatedCode}`;
+    const text = `¡Únete a mi Tanda Privada "${nombre}" en EsTuTanda! Ahorramos $${currentTipo.monto} a la semana de forma segura. Usa mi código: ${generatedCode}`;
     const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
 
     try {

@@ -72,8 +72,8 @@ export default function JoinTandaScreen({ user, navigate, routeParams }) {
           <Text style={styles.backText}>← Volver</Text>
         </TouchableOpacity>
 
-        <Text style={styles.title}>🔍 Buscar Tanda</Text>
-        <Text style={styles.subtitle}>Ingresa el código que te compartieron para ver la tanda y unirte</Text>
+        <Text style={styles.title}>🔍 Buscar EstuTanda</Text>
+        <Text style={styles.mainFeatureText}>“Aquí no solo ahorras… aquí tu estutanda está protegida y puedes ganar más si cumples”</Text>
 
         {/* BUSCADOR */}
         <View style={styles.searchRow}>
@@ -107,7 +107,7 @@ export default function JoinTandaScreen({ user, navigate, routeParams }) {
               </View>
               <View style={styles.previewItem}>
                 <Text style={styles.previewLabel}>👥 Participantes</Text>
-                <Text style={styles.previewValue}>{tandaPreview.participantes?.length || 0}<Text style={styles.previewSub}>/10</Text></Text>
+                <Text style={styles.previewValue}>{estutandaPreview.participantes?.length || 0}<Text style={styles.previewSub}>/10</Text></Text>
               </View>
               <View style={styles.previewItem}>
                 <Text style={styles.previewLabel}>🏦 Recibes</Text>
@@ -115,13 +115,13 @@ export default function JoinTandaScreen({ user, navigate, routeParams }) {
               </View>
               <View style={styles.previewItem}>
                 <Text style={styles.previewLabel}>📅 Duración</Text>
-                <Text style={styles.previewValue}>{tandaPreview.duracion_semanas}<Text style={styles.previewSub}> semanas</Text></Text>
+                <Text style={styles.previewValue}>{estutandaPreview.duracion_semanas}<Text style={styles.previewSub}> semanas</Text></Text>
               </View>
             </View>
 
             <View style={styles.trustRow}>
-              <Text style={styles.trustText}>🛡️ Fondo de Protección Activo</Text>
-              <Text style={styles.trustText}>✅ Sistema Verificado</Text>
+              <Text style={styles.heroTitle}>La primera app donde tu estutanda nunca se detiene</Text>
+              <Text style={styles.badgeText}>⭐ NUEVA ERA DEL AHORRO</Text>
             </View>
 
             <TouchableOpacity
